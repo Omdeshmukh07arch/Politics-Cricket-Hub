@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Politics | PC Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>PC Hub</h2>
+        <button onclick="toggleTheme()">🌙 Dark Mode</button>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="politics.html">Politics</a>
+            <a href="cricket.html">Cricket</a>
+            <a href="news.html">News</a>
+            <a href="career.html">Career Guidance</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>🇮🇳 Indian Politics</h1>
+        <p>Explore Indian political leaders and parties.</p>
+    </section>
+
+    <section class="container">
+        <h2>Popular Political Leaders</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Narendra Modi</h3>
+                <p>Prime Minister of India</p>
+                <p>Political Party: BJP</p>
+                <button onclick="toggleFavourite('Narendra Modi')">
+                  ❤️ Favourite
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Rahul Gandhi</h3>
+                <p>Leader of Opposition in Lok Sabha</p>
+                <p>Political Party: INC</p>
+                <button onclick="toggleFavourite('Rahul Gandhi')">
+                  ❤️ Favourite
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Amit Shah</h3>
+                <p>Union Home Minister</p>
+                <p>Political Party: BJP</p>
+                <button onclick="toggleFavourite('Amit Shah')">
+                  ❤️ Favourite
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Mallikarjun Kharge</h3>
+                <p>President of Indian National Congress</p>
+                <p>Political Party: INC</p>
+                <button onclick="toggleFavourite('Mallikarjun Kharge')">
+                  ❤️ Favourite
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Politics & Cricket Hub</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politics & Cricket Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>PC Hub</h2>
+        <button onclick="toggleTheme()">🌙 Dark Mode</button>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="politics.html">Politics</a>
+            <a href="cricket.html">Cricket</a>
+            <a href="news.html">News</a>
+            <a href="career.html">Career Guidance</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Politics & Cricket Hub</h1>
+
+        <p>
+            Your one-stop destination for Indian Politics
+            and Cricket Updates.
+        </p>
+        <select id="searchCategory">
+    <option value="all">All Categories</option>
+    <option value="politician">Politician</option>
+    <option value="cricketer">Cricketer</option>
+</select>
+
+<input
+    type="text"
+    id="searchInput"
+    placeholder="Search any politician or cricketer..."
+    onkeyup="searchItems()"
+>
+<br>
+<button onclick="searchCricketAPI()">
+    Search Cricket Database
+</button>
+
+<div id="searchResults"></div>
+    </section>
+
+    <!-- Main Categories -->
+    <section class="container">
+
+        <h2>Explore Our Categories</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🇮🇳 Indian Politics</h3>
+                <p>
+                    Explore political leaders, parties,
+                    elections and government updates.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏏 Cricket World</h3>
+                <p>
+                    Explore cricket teams, players,
+                    matches and cricket information.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Politics & Cricket Hub | Created by Student</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
