@@ -319,34 +319,6 @@ function toggleFavourite(name) {
 
 }
 
-async function searchCricketAPI() {
-    const query = document.getElementById("searchInput").value.trim();
-    const results = document.getElementById("searchResults");
 
-    if (!query) {
-        results.innerHTML = "Please enter a cricketer name.";
-        return;
-    }
 
-    results.innerHTML = "Searching cricket database...";
-
-    try {
-        const response = await fetch(
-            `/api/cricket/search?q=${encodeURIComponent(query)}`
-        );
-
-        const data = await response.json();
-
-        if (!response.ok) {
-            results.innerHTML = data.error || "Cricket search failed.";
-            return;
-        }
-
-        const pre = document.createElement("pre");
-        pre.textContent = JSON.stringify(data, null, 2);
-        results.replaceChildren(pre);
-
-    } catch (error) {
-        results.innerHTML = "Unable to connect to the server.";
-    }
-}
+   
